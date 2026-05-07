@@ -4,3 +4,5 @@ COPY nginx.conf /etc/nginx/nginx.conf
 
 EXPOSE 1935
 EXPOSE 8080
+
+CMD ["nginx", "-c", "/etc/nginx/nginx.conf", "-g", "daemon off;"]
